@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-label="Alertas de fauna">
+<defs><pattern id="d" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#a78bfa" fill-opacity=".25"/></pattern></defs>
+<rect width="1200" height="800" fill="#121018"/><rect width="1200" height="800" fill="url(#d)"/>
+<circle cx="980" cy="200" r="260" fill="none" stroke="#2a2540" stroke-width="2"/>
+<circle cx="980" cy="200" r="170" fill="none" stroke="#8b5cf6" stroke-opacity=".5" stroke-width="2"/>
+<circle cx="1010" cy="620" r="120" fill="#8b5cf6" fill-opacity=".12"/>
+<circle cx="860" cy="470" r="14" fill="#4ade80"/>
+<text x="80" y="420" font-family="Space Grotesk, Arial, sans-serif" font-size="88" font-weight="700" fill="#e7e5f0">Alertas de fauna</text>
+<text x="84" y="480" font-family="JetBrains Mono, monospace" font-size="30" fill="#4ade80">Propuesta para SERFOR</text>
+<text x="84" y="720" font-family="JetBrains Mono, monospace" font-size="22" fill="#b9b4cc">Reemplazar por una captura real del proyecto</text></svg>

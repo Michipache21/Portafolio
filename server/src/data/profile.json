@@ -1,0 +1,301 @@
+{
+  "person": {
+    "name": "Ricardo Calderon",
+    "roles": "Fullstack Jr · Analista de Datos Jr",
+    "location": "Lima, Perú",
+    "email": "ricardo.calderon4@unmsm.edu.pe",
+    "github": "https://github.com/Michipache21",
+    "linkedin": "https://linkedin.com/in/REEMPLAZAR-USUARIO",
+    "cv": "/cv-ricardo.pdf"
+  },
+  "hero": {
+    "lead": "Productos web completos,",
+    "accent": "respaldados por datos",
+    "intro": "Soy Ricardo Calderon, egresado de Ingeniería de Software (UNMSM). Combino frontend, backend ligero y Business Intelligence para construir soluciones de extremo a extremo.",
+    "code": {
+      "name": "ricardo",
+      "fields": [
+        [
+          "rol",
+          "Fullstack Jr"
+        ],
+        [
+          "frontend",
+          [
+            "React",
+            "TypeScript"
+          ]
+        ],
+        [
+          "backend",
+          [
+            "Supabase",
+            "PostgreSQL"
+          ]
+        ],
+        [
+          "datos",
+          [
+            "Power BI",
+            "Pentaho"
+          ]
+        ],
+        [
+          "disponible",
+          true
+        ]
+      ]
+    }
+  },
+  "stats": [
+    {
+      "value": "Egr.",
+      "label": "Ing. de Software UNMSM"
+    },
+    {
+      "value": "2",
+      "label": "sitios en producción"
+    },
+    {
+      "value": "B1",
+      "label": "inglés técnico"
+    }
+  ],
+  "about": "Egresado de Ingeniería de Software de la UNMSM, con enfoque en el desarrollo full stack. Me motiva crear experiencias digitales claras y accesibles, y mantenerme al día con las herramientas del campo. Soy una persona de equipo: escucho, comparto y busco que el trabajo salga bien para todos. Mi meta es seguir creciendo como desarrollador full stack y analista de datos.",
+  "projects": [
+    {
+      "title": "StatistikData",
+      "label": "Freelance · 2026",
+      "description": "Plataforma educativa completa, del prototipo en Figma al despliegue en producción con dominio propio en Cloudflare.",
+      "tags": [
+        "React",
+        "Supabase",
+        "Cloudflare",
+        "Figma"
+      ],
+      "links": [
+        {
+          "label": "Ver sitio →",
+          "href": "https://statistikdata.com"
+        }
+      ],
+      "image": {
+        "src": "/projects/statistikdata.svg",
+        "alt": "Portada de StatistikData, plataforma educativa"
+      }
+    },
+    {
+      "title": "Dashboards de trayectoria estudiantil",
+      "label": "Académico · BI 2025",
+      "description": "Dashboards en Power BI y ETL en Pentaho para analizar 4 años de egresados, retirados y repitentes.",
+      "tags": [
+        "Power BI",
+        "Pentaho",
+        "SQL"
+      ],
+      "links": [],
+      "image": {
+        "src": "/projects/dashboards-bi.svg",
+        "alt": "Portada de los dashboards de trayectoria estudiantil"
+      }
+    },
+    {
+      "title": "Alertas contra la caza y tráfico de fauna",
+      "label": "Académico · 2026",
+      "description": "Propuesta para SERFOR: registro, clasificación y seguimiento de incidentes de caza y tráfico ilegal.",
+      "tags": [
+        "React",
+        "TypeScript",
+        "Supabase"
+      ],
+      "links": [],
+      "image": {
+        "src": "/projects/alertas-fauna.svg",
+        "alt": "Portada del sistema de alertas contra la caza y tráfico de fauna"
+      }
+    },
+    {
+      "title": "Web IEEE-CS UNMSM",
+      "label": "Voluntariado · 2024",
+      "description": "Sitio institucional entregado en 2 meses y hoy en producción. Responsivo y probado en los principales navegadores.",
+      "tags": [
+        "HTML5",
+        "CSS3",
+        "JavaScript"
+      ],
+      "links": [],
+      "image": {
+        "src": "/projects/ieee-cs.svg",
+        "alt": "Portada del sitio web de IEEE-CS UNMSM"
+      }
+    }
+  ],
+  "moreProjects": [
+    {
+      "title": "MAVA",
+      "description": "Extensión Chrome · accesibilidad visual"
+    },
+    {
+      "title": "NAVA",
+      "description": "Navegación auditiva para MAVA"
+    },
+    {
+      "title": "Pay Tracker",
+      "description": "App móvil de finanzas · Expo"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Desarrollador Frontend (voluntariado)",
+      "org": "IEEE Computer Society · Fábrica de Software UNMSM",
+      "period": "Sep – Nov 2024",
+      "highlights": [
+        "Desarrollé y publiqué en 2 meses la web institucional de IEEE Computer Society Chapter UNMSM; hoy está en producción.",
+        "Implementé interfaces responsivas con principios de UX/UI y verifiqué la compatibilidad en los principales navegadores.",
+        "Configuré y di soporte al entorno de trabajo (Windows/Linux) del equipo de desarrollo.",
+        "Recibí reconocimiento por mi contribución voluntaria al desarrollo tecnológico institucional (2024)."
+      ]
+    }
+  ],
+  "layers": [
+    {
+      "name": "Frontend",
+      "tools": "React · TypeScript"
+    },
+    {
+      "name": "Backend",
+      "tools": "Supabase · Postgres"
+    },
+    {
+      "name": "Datos / BI",
+      "tools": "Power BI · Pentaho"
+    }
+  ],
+  "stack": [
+    {
+      "title": "frontend",
+      "items": [
+        {
+          "name": "HTML5",
+          "icon": "HTML"
+        },
+        {
+          "name": "CSS3",
+          "icon": "CSS"
+        },
+        {
+          "name": "JavaScript"
+        },
+        {
+          "name": "TypeScript"
+        },
+        {
+          "name": "React"
+        }
+      ]
+    },
+    {
+      "title": "backend y bases de datos",
+      "items": [
+        {
+          "name": "Supabase"
+        },
+        {
+          "name": "PostgreSQL"
+        },
+        {
+          "name": "SQL"
+        }
+      ]
+    },
+    {
+      "title": "business intelligence",
+      "items": [
+        {
+          "name": "Power BI"
+        },
+        {
+          "name": "Pentaho"
+        },
+        {
+          "name": "Excel",
+          "note": "Avanzado"
+        }
+      ]
+    },
+    {
+      "title": "diseño",
+      "items": [
+        {
+          "name": "Figma"
+        },
+        {
+          "name": "Canva"
+        }
+      ]
+    },
+    {
+      "title": "sistemas y herramientas",
+      "items": [
+        {
+          "name": "Linux",
+          "note": "Admin. básica"
+        },
+        {
+          "name": "Windows",
+          "note": "Avanzado"
+        },
+        {
+          "name": "Git"
+        },
+        {
+          "name": "GitHub"
+        },
+        {
+          "name": "Trello"
+        },
+        {
+          "name": "Notion"
+        }
+      ]
+    },
+    {
+      "title": "IA aplicada al desarrollo",
+      "items": [
+        {
+          "name": "Copilot"
+        },
+        {
+          "name": "ChatGPT"
+        },
+        {
+          "name": "Claude"
+        },
+        {
+          "name": "Prompt Eng.",
+          "icon": "Prompts"
+        }
+      ]
+    }
+  ],
+  "education": [
+    {
+      "title": "Ingeniería de Software · UNMSM",
+      "detail": "Egresado · ingreso en marzo 2022 · FISI"
+    },
+    {
+      "title": "Finalista · desarrollo web",
+      "detail": "Competencia interna de la facultad · 2024"
+    },
+    {
+      "title": "ITIL y sistemas operativos",
+      "detail": "Fundamentos ITIL · Windows y Linux básico"
+    }
+  ],
+  "aspirations": [
+    "Crecer como desarrollador fullstack y analista de datos.",
+    "Transformar datos comerciales en insights accionables.",
+    "Aportar a la mejora continua de procesos y al análisis del negocio."
+  ],
+  "languages": "español (nativo) · inglés B1"
+}
